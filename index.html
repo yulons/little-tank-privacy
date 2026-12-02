@@ -29,8 +29,9 @@ The app does not send it to us. The name you enter only appears on your own Dyna
 an order completed, session length. They do not include names you type. You can turn this off at any time in
 Settings → "Send anonymous statistics". Firebase also records standard technical data such as device model, OS
 version, app version, country and an app-instance identifier.</li>
+<li><b>Crash reports</b> (Firebase Crashlytics): if the app crashes, it sends the error details, the state of the app at that moment and basic device data (model, OS version) so we can fix it. No names you typed. Turning off "Send anonymous statistics" in Settings also turns these off.</li>
 <li><b>Rewarded ads</b> (Google AdMob), shown only when you choose to watch one. Google may use the advertising
-identifier and device data to serve and measure ads. On iOS the app asks for your permission (App Tracking
+identifier, device data and an approximate location (worked out from your IP address) to serve and measure ads. On iOS the app asks for your permission (App Tracking
 Transparency) and, where required, for consent (Google UMP). If you refuse, ads are still shown but not
 personalised, and the game plays the same.</li>
 <li><b>Cloud save</b> (Game Center on iOS, Google Play Games on Android), if enabled in your build: a copy of your save
@@ -81,8 +82,9 @@ chúng tôi. Tên bạn nhập chỉ hiện trên thẻ Dynasty Card của chín
 hoàn thành đơn hàng, thời gian mỗi phiên. Không gồm tên bạn đặt. Bạn tắt được bất cứ lúc nào ở Cài đặt → "Gửi số liệu
 ẩn danh". Firebase cũng ghi dữ liệu kỹ thuật chuẩn như loại máy, phiên bản hệ điều hành, phiên bản app, quốc gia và một
 mã định danh của lần cài app.</li>
-<li><b>Quảng cáo thưởng</b> (Google AdMob), chỉ hiện khi bạn chọn xem. Google có thể dùng mã định danh quảng cáo và dữ liệu
-máy để phát và đo quảng cáo. Trên iOS game hỏi quyền của bạn (App Tracking Transparency) và, nơi luật yêu cầu, hỏi đồng ý
+<li><b>Báo lỗi sập app</b> (Firebase Crashlytics): nếu app bị sập, game gửi chi tiết lỗi, trạng thái app lúc đó và dữ liệu máy cơ bản (kiểu máy, phiên bản hệ điều hành) để chúng tôi sửa. Không có tên bạn đặt. Tắt "Gửi số liệu ẩn danh" trong Cài đặt cũng tắt luôn báo lỗi.</li>
+<li><b>Quảng cáo thưởng</b> (Google AdMob), chỉ hiện khi bạn chọn xem. Google có thể dùng mã định danh quảng cáo, dữ liệu
+máy và vị trí gần đúng (suy ra từ địa chỉ IP) để phát và đo quảng cáo. Trên iOS game hỏi quyền của bạn (App Tracking Transparency) và, nơi luật yêu cầu, hỏi đồng ý
 (Google UMP). Từ chối thì vẫn có quảng cáo nhưng không riêng cho bạn, game chơi như cũ.</li>
 <li><b>Sao lưu đám mây</b> (Game Center trên iOS, Google Play Games trên Android), nếu bản của bạn bật: một bản sao ván chơi
 lưu trong tài khoản Apple hoặc Google của chính bạn để khôi phục trên máy mới. Chúng tôi không xem được.</li>
